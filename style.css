@@ -1,0 +1,218 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#0f172a;
+  color:white;
+  overflow-x:hidden;
+  transition:0.5s;
+}
+
+/* NAVBAR */
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 10%;
+  position:fixed;
+  width:100%;
+  background:rgba(0,0,0,0.3);
+  backdrop-filter:blur(10px);
+  z-index:1000;
+}
+
+nav ul{
+  display:flex;
+  gap:30px;
+  list-style:none;
+}
+
+nav ul li a{
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+nav ul li a:hover{
+  color:cyan;
+}
+
+.logo{
+  color:yellowgreen;
+}
+
+#toggle{
+  padding:10px;
+  border:none;
+  border-radius:50%;
+  cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+  min-height:100vh;
+  display:flex;
+  justify-content:space-around;
+  align-items:center;
+  padding:100px 10%;
+}
+
+.hero-text{
+  max-width:500px;
+}
+
+.hero-text h1{
+  font-size:60px;
+}
+
+.hero-text span{
+  color:red;
+}
+
+.hero-text h2{
+  margin:20px 0;
+}
+
+.hero-text button{
+  padding:12px 25px;
+  border:none;
+  background:cyan;
+  border-radius:30px;
+  cursor:pointer;
+  margin-top:20px;
+  font-weight:bold;
+}
+
+.hero-image img{
+  width:350px;
+  border-radius:50%;
+  border:5px solid rgb(0, 255, 102);
+  animation:float 3s infinite ease-in-out;
+}
+
+@keyframes float{
+  50%{
+    transform:translateY(-20px);
+  }
+}
+
+/* ABOUT */
+
+.about,
+.skills,
+.projects,
+.contact{
+  padding:100px 10%;
+  text-align:center;
+}
+
+.about h2,
+.skills h2,
+.projects h2,
+.contact h2{
+  font-size:80px;
+  margin-bottom:30px;
+}
+.about p{
+  font-size: 28px;
+  width: 80%;
+  margin: auto;
+}
+
+
+/* SKILLS */
+
+.skill-box{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.card{
+  padding:30px;
+  width:150px;
+  background:#1e293b;
+  border-radius:20px;
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  background:cyan;
+  color:black;
+}
+
+/* PROJECTS */
+
+.project-container{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.project-card{
+  width:300px;
+  background:#1e293b;
+  padding:30px;
+  border-radius:20px;
+  transition:0.4s;
+}
+
+.project-card:hover{
+  transform:scale(1.05);
+}
+
+/* CONTACT */
+
+form{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+  max-width:500px;
+  margin:auto;
+}
+
+input,
+textarea{
+  padding:15px;
+  border:none;
+  border-radius:10px;
+}
+
+textarea{
+  height:150px;
+}
+
+form button{
+  padding:15px;
+  border:none;
+  background:cyan;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+/* LIGHT MODE */
+
+.light{
+  background:pink;
+  color:black;
+}
+
+.light nav{
+  background:white;
+}
+
+.light .card,
+.light .project-card{
+  background:#ddd;
+}
